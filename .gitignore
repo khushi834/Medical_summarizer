@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# Virtual environments
+venv/
+env/
+med_summ/
+.med_summ/
+.mypy_cache/
+.pytest_cache/
+
+# Secrets and environment
+.env
+.env.*
+
+# Hugging Face & spaCy model cache
+.cache/
+~/.cache/huggingface/
+~/.cache/torch/
+~/.cache/spacy/
+
+# Package management
+pip-wheel-metadata/
+*.whl
+
+# Streamlit
+.streamlit/
+*.toml
+
+# Test artifacts
+coverage.xml
+htmlcov/
+*.cover
+*.coverage
+
+# IDEs & editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Deployment artifacts
+*.db
+medical.db
+*.sqlite3
+*.bak
+*.pid
+*.log
+*.gz

@@ -1,0 +1,26 @@
+# PyTorch stack (for CPU inference)
+torch==2.6.0
+torchaudio==2.6.0
+torchvision==0.21.0
+
+# Data handling
+numpy==1.26.0
+pandas==2.2.2
+
+# FastAPI backend
+fastapi==0.115.2
+uvicorn==0.30.1
+sqlalchemy==2.0.30
+python-jose==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Streamlit frontend
+streamlit==1.35.0
+requests==2.32.3
+
+# spaCy for entity extraction
+spacy==3.7.4
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.0/en_core_web_sm-3.7.0-py3-none-any.whl
+
+# Optional: dotenv for environment variables
+python-dotenv==1.0.1
